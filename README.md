@@ -58,7 +58,7 @@ Este projeto realiza uma **Análise Exploratória de Dados (EDA)** sobre os micr
 
 ```
 analise-enem-2023/
-├── analise_enem_2023.ipynb   # Notebook principal com toda a análise
+├── analiseENEM.ipynb         # Notebook principal com toda a análise
 ├── README.md                 # Este arquivo
 └── .gitignore                # Exclui o CSV (muito grande para o GitHub)
 ```
@@ -80,15 +80,15 @@ pip install pandas matplotlib seaborn jupyter
 
 **3. Baixe o dataset**
 
-O arquivo CSV não está incluído no repositório por conta do tamanho (441MB). Baixe os microdados diretamente no Kaggle:
+O arquivo CSV não está incluído no repositório por conta do tamanho (441MB). Os microdados oficiais ficam no portal do INEP:
 
-🔗 [ENEM 2023 - Microdados (Kaggle)](https://www.kaggle.com/datasets)
+🔗 [Microdados do ENEM (INEP)](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem)
 
-Após baixar, coloque o arquivo `MICRODADOS_ENEM_2023_trabalhado.csv` na mesma pasta do notebook.
+O notebook lê o arquivo `MICRODADOS_ENEM_2023_trabalhado.csv`, uma versão tratada dos microdados originais. Coloque-o na mesma pasta do notebook.
 
 **4. Execute o notebook**
 ```bash
-jupyter notebook analise_enem_2023.ipynb
+jupyter notebook analiseENEM.ipynb
 ```
 
 Execute as células em ordem (`Run All` ou `Shift+Enter` em cada célula).
