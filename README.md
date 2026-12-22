@@ -8,7 +8,7 @@
 
 Este projeto realiza uma **Análise Exploratória de Dados (EDA)** sobre os microdados oficiais do ENEM 2023, disponibilizados pelo INEP. O objetivo é identificar padrões de desempenho entre diferentes grupos socioeconômicos e regionais, respondendo a perguntas concretas sobre desigualdade educacional no Brasil.
 
-É o primeiro projeto do meu portfólio de dados, desenvolvido como parte da minha transição de carreira para a área de dados.
+É o primeiro projeto do meu portfólio de dados, desenvolvido durante a graduação em Sistemas de Informação na UFG.
 
 ---
 
@@ -28,15 +28,19 @@ Este projeto realiza uma **Análise Exploratória de Dados (EDA)** sobre os micr
 - Candidatos na faixa mais alta (Q — acima de R$ 28.240) ultrapassam **650 pontos**
 - Diferença total entre extremos: **mais de 150 pontos** na nota geral
 
+![Nota geral média por faixa de renda](images/nota-por-renda.png)
+
 ### 2. Desempenho por Estado (UF)
-- Estados do **Sudeste e Sul** (DF, SP, MG, SC, RS) lideram o ranking de notas
-- Estados do **Norte e Nordeste** (AM, AP, MA) concentram os menores desempenhos
-- A diferença entre o estado com maior e menor média supera **80 pontos**, evidenciando forte desigualdade regional
+- **MG, SP, SC e RS** (Sudeste e Sul) lideram o ranking de notas, seguidos pelo **DF**
+- Estados do **Norte e Nordeste** (AM, MA, AP) concentram os menores desempenhos
+- A diferença entre o estado com maior e menor média é de **67 pontos** (MG com 566 e AM com 499), evidenciando forte desigualdade regional
+
+![Nota geral média por estado](images/nota-por-uf.png)
 
 ### 3. Escola Pública × Privada
 - Alunos de **escolas privadas** apresentam nota geral média ~**616 pontos**
 - Alunos de **escolas públicas** apresentam nota geral média ~**516 pontos**
-- Diferença de aproximadamente **100 pontos** — equivalente a quase um desvio padrão
+- Diferença de aproximadamente **100 pontos**
 
 > ⚠️ **Nota metodológica:** estas análises são descritivas. As variáveis (renda, tipo de escola, UF) são altamente correlacionadas entre si — não foi realizado controle estatístico para isolar o efeito individual de cada fator.
 
@@ -59,6 +63,7 @@ Este projeto realiza uma **Análise Exploratória de Dados (EDA)** sobre os micr
 ```
 analise-enem-2023/
 ├── analiseENEM.ipynb         # Notebook principal com toda a análise
+├── images/                   # Gráficos usados neste README
 ├── README.md                 # Este arquivo
 └── .gitignore                # Exclui o CSV (muito grande para o GitHub)
 ```
